@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yashasvi Adlak — Computer Science student at VIT Chennai.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Yashasvi Adlak | Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Readability and project-list fixes -->
+  <style>
+    body {
+      font-size: 17px;
+      line-height: 1.75;
+    }
+
+    p, li {
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .hero-description,
+    .about-copy p,
+    .project-description,
+    .project-card li,
+    .section-heading > p,
+    .contact-panel > p,
+    .experience-item p {
+      font-size: 17px;
+      line-height: 1.85;
+    }
+
+    .project-card ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 18px 0;
+    }
+
+    .project-card li {
+      position: relative;
+      padding-left: 22px;
+      margin: 10px 0;
+    }
+
+    .project-card li::before {
+      content: "•";
+      position: absolute;
+      left: 3px;
+      top: 0;
+      color: #f28bc7;
+      font-size: 20px;
+      line-height: 1.5;
+    }
+
+    .social-links a,
+    .contact-socials a {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .social-links img,
+    .contact-socials img,
+    .repo-link img {
+      width: 21px;
+      height: 21px;
+      object-fit: contain;
+    }
+
+    .certificate-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .certificate-buttons a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border: 1px solid rgba(242, 139, 199, 0.45);
+      border-radius: 9px;
+      color: #f5b4dc;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+
+    .certificate-buttons a:hover {
+      background: rgba(242, 139, 199, 0.12);
+      border-color: #f28bc7;
+      transform: translateY(-2px);
+    }
+
+    .linkedin-link {
+      color: #79b8ff;
+    }
+
+    @media (max-width: 600px) {
+      body, p, li,
+      .hero-description,
+      .about-copy p,
+      .project-description,
+      .project-card li,
+      .section-heading > p,
+      .contact-panel > p,
+      .experience-item p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="ambient ambient-pink"></div>
+  <div class="ambient ambient-blue"></div>
+  <div class="grid-overlay"></div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home"><span>&lt;</span>YA<span>/&gt;</span></a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i></i><i></i><i></i>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> COMPUTER SCIENCE UNDERGRADUATE · VIT CHENNAI</div>
+        <p class="intro-line">Hi, I'm</p>
+        <h1>Yashasvi<br><span class="gradient-text">Adlak.</span></h1>
+        <h2>Curious about how things work.<br><span class="soft-accent">Motivated to build what’s next.</span></h2>
+
+        <p class="hero-description">
+          I’m a second-year CSE student who enjoys getting from an idea to something that actually works.
+          I’ve explored that through software, databases, blockchain and machine learning projects — and I’m
+          keen to bring that hands-on mindset to an internship where I can contribute and keep getting better.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span>↘</span></a>
+          <a class="button button-quiet" href="mailto:yashasviadlak8@gmail.com">Get in touch</a>
+        </div>
+
+        <div class="social-links" aria-label="Social profiles">
+          <a href="https://github.com/yashasviadlak8-maker" target="_blank" rel="noopener noreferrer" title="GitHub">
+            <img src="https://cdn.simpleicons.org/github/F4F2FA" alt="GitHub">
+          </a>
+          <a class="linkedin-link" href="https://www.linkedin.com/in/yashasvi-adlak-1b65a73a1/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+            <img src="https://cdn.simpleicons.org/linkedin/79B8FF" alt="LinkedIn">
+          </a>
+          <a href="https://www.instagram.com/yashasviadlak/" target="_blank" rel="noopener noreferrer" title="Instagram">
+            <img src="https://cdn.simpleicons.org/instagram/FF91C8" alt="Instagram">
+          </a>
+          <a href="mailto:yashasviadlak8@gmail.com" title="Email">
+            <img src="https://cdn.simpleicons.org/gmail/FF91C8" alt="Email">
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-side reveal">
+        <div class="code-window">
+          <div class="window-top">
+            <div class="window-dots"><b></b><b></b><b></b></div>
+            <span>about-me.js</span>
+            <span class="window-more">•••</span>
+          </div>
+          <div class="code-content">
+            <p class="code-comment">// A quick introduction</p>
+            <p><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {</p>
+            <div class="indent">
+              <p><span class="code-property">name</span>: <span class="code-string">"Yashasvi Adlak"</span>,</p>
+              <p><span class="code-property">degree</span>: <span class="code-string">"B.Tech CSE"</span>,</p>
+              <p><span class="code-property">year</span>: <span class="code-string">"Second Year"</span>,</p>
+              <p><span class="code-property">university</span>: <span class="code-string">"VIT Chennai"</span>,</p>
+              <p><span class="code-property">interests</span>: [</p>
+              <div class="indent">
+                <p><span class="code-string">"Building software"</span>,</p>
+                <p><span class="code-string">"Solving problems"</span>,</p>
+                <p><span class="code-string">"Learning by doing"</span></p>
+              </div>
+              <p>],</p>
+              <p><span class="code-property">status</span>: <span class="code-string">"Open to opportunities"</span></p>
+            </div>
+            <p>};</p>
+            <p class="terminal-prompt"><span>yashasvi@portfolio</span>:~$ <b>_</b></p>
+          </div>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Learn something. Build something. Repeat.</span></div>
+      </div>
+
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-heading reveal">
+        <span class="section-kicker">01 / A LITTLE CONTEXT</span>
+        <h2>Not just interested in tech.<br><span class="gradient-text">I like getting my hands on it.</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            The part of computer science I enjoy most is turning a concept into a working solution.
+            That has taken me from writing smart contracts for a food-redistribution prototype, to
+            designing a parking database, to experimenting with sensor data and machine learning.
+          </p>
+          <p>
+            I’m still early in my journey, so I’m intentional about building a strong foundation,
+            asking better questions and learning from the people I work with. I’m looking for an
+            internship where I can take on real tasks, be useful to a team and leave having learned
+            how good engineering happens outside the classroom.
+          </p>
+        </div>
+
+        <aside class="about-facts reveal">
+          <div class="fact-row"><span>STUDYING</span><strong>B.Tech · CSE (Core)</strong></div>
+          <div class="fact-row"><span>UNIVERSITY</span><strong>VIT Chennai</strong></div>
+          <div class="fact-row"><span>CURRENT YEAR</span><strong>Second Year</strong></div>
+          <div class="fact-row"><span>INTERESTS</span><strong>Software · Data · Systems</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-kicker">02 / TOOLKIT</span>
+        <h2>Technologies I’ve <span class="gradient-text">worked with.</span></h2>
+        <p>A snapshot of tools used across my coursework and projects.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <span class="skill-symbol">&lt;/&gt;</span>
+          <h3>Languages</h3>
+          <div class="tags"><span>C</span><span>Java</span><span>Python</span><span>SQL / PL-SQL</span><span>Solidity</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-symbol">▤</span>
+          <h3>Databases</h3>
+          <div class="tags"><span>Oracle</span><span>CockroachDB</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-symbol">⌘</span>
+          <h3>Libraries & Frameworks</h3>
+          <div class="tags"><span>Streamlit</span><span>scikit-learn</span><span>NumPy</span><span>Pandas</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-symbol">⚙</span>
+          <h3>Tools & Hardware</h3>
+          <div class="tags"><span>Git</span><span>GitHub</span><span>Remix IDE</span><span>ESP32</span><span>DHT22</span><span>MQ-135</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-kicker">03 / SELECTED WORK</span>
+        <h2>Things I’ve <span class="gradient-text">built.</span></h2>
+        <p>Each project taught me something different about designing, building and testing a solution.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-meta"><span>PROJECT_01</span><span>BLOCKCHAIN</span></div>
+          <div class="project-icon">◈</div>
+          <h3>Food Surplus Exchange</h3>
+          <p class="project-subtitle">FSE · Surplus food redistribution</p>
+          <p class="project-description">A blockchain-based platform using order-book mechanics to connect surplus food donors with NGOs.</p>
+          <ul>
+            <li>Developed NGO-side Solidity contracts for order placement, cancellation and settlement.</li>
+            <li>Implemented custody handoff tracking and a soulbound ERC-721 credit token for verified delivery.</li>
+            <li>Built the order-to-handoff-to-token lifecycle as a working prototype. Not deployed.</li>
+          </ul>
+          <div class="tags"><span>Solidity</span><span>ERC-721</span><span>Smart Contracts</span></div>
+          <div class="project-bottom"><span>TEAM PROJECT</span><a class="repo-link" href="https://github.com/yashasviadlak8-maker/FSE" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/F4F2FA" alt=""> View repository <b>↗</b></a></div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-meta"><span>PROJECT_02</span><span>DATABASE SYSTEMS</span></div>
+          <div class="project-icon">▦</div>
+          <h3>ParkWise</h3>
+          <p class="project-subtitle">Smart Parking & Reservation System</p>
+          <p class="project-description">A parking reservation system built around reliable booking, slot management and vehicle-exit workflows.</p>
+          <ul>
+            <li>Designed a BCNF-normalised schema and populated it with synthetic sample data.</li>
+            <li>Created triggers for double-booking prevention, slot occupancy and wallet refunds.</li>
+            <li>Built a Streamlit interface and re-implemented the system on CockroachDB for comparison.</li>
+          </ul>
+          <div class="tags"><span>Oracle PL/SQL</span><span>CockroachDB</span><span>Streamlit</span></div>
+          <div class="project-bottom"><span>TEAM PROJECT</span><a class="repo-link" href="https://github.com/yashasviadlak8-maker/parkwise" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/F4F2FA" alt=""> View repository <b>↗</b></a></div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-meta"><span>PROJECT_03</span><span>ML / IOT</span></div>
+          <div class="project-icon">⌁</div>
+          <h3>GRAIN-EYE</h3>
+          <p class="project-subtitle">Grain Storage Spoilage Monitor</p>
+          <p class="project-description">A prototype that estimates grain spoilage risk from temperature, humidity and gas readings.</p>
+          <ul>
+            <li>Used an ESP32 node with DHT22 and MQ-135 sensor inputs.</li>
+            <li>Trained a Random Forest classifier for Low, Moderate and High spoilage-risk categories.</li>
+            <li>Built the prototype pipeline using a synthetic dataset, with a path to retraining on real sensor data.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>scikit-learn</span><span>ESP32</span><span>IoT</span></div>
+          <div class="project-bottom"><span>TEAM PROJECT</span><a class="repo-link" href="https://github.com/yashasviadlak8-maker/grain-eye-ml" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/F4F2FA" alt=""> View repository <b>↗</b></a></div>
+        </article>
+
+        <article class="project-card featured-project reveal">
+          <div class="project-meta"><span>PROJECT_04</span><span>FINTECH / OPTIMISATION</span></div>
+          <div class="project-icon">⌗</div>
+          <div class="personal-label"><span></span> INDEPENDENT PROJECT</div>
+          <h3>Liquidation Engine</h3>
+          <p class="project-subtitle">Tax-aware sell-plan optimisation</p>
+          <p class="project-description">A planning engine that finds a sell plan for a requested withdrawal while minimising capital-gains tax under Indian rules, with FIFO enforced per demat account.</p>
+          <ul>
+            <li>Uses an exact CP-SAT optimisation solver and validates results against exhaustive search.</li>
+            <li>Includes tradebook ingestion, a FastAPI service and a browser-based interface.</li>
+            <li>AI is limited to parsing and explanations; the optimisation decision remains deterministic.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>OR-Tools / CP-SAT</span><span>FastAPI</span><span>Optimisation</span></div>
+          <div class="project-bottom"><span>INDEPENDENT PROJECT</span><a class="repo-link" href="https://github.com/yashasviadlak8-maker/liquidation-engine" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/F4F2FA" alt=""> View repository <b>↗</b></a></div>
+        </article>
+      </div>
+      <p class="section-footnote">Repository links open the corresponding GitHub projects in a new tab.</p>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certifications">
+      <div class="section-heading reveal">
+        <span class="section-kicker">04 / CERTIFICATIONS</span>
+        <h2>Learning beyond the <span class="gradient-text">classroom.</span></h2>
+        <p>My completed Forage job simulations and certificates.</p>
+      </div>
+
+      <div class="cert-list">
+        <article class="cert-card reveal">
+          <div class="cert-mark">F</div>
+          <div class="cert-info">
+            <span>FORAGE · COMPLETION CERTIFICATE</span>
+            <h3>Job Simulation Certificate 1</h3>
+            <p>Open the original PDF certificate issued by Forage.</p>
+            <div class="certificate-buttons">
+              <a href="https://www.theforage.com/completion-certificates/nkmk7gJitYs4TBvoA/9Wvq4L2WCFQDyyPp3_nkmk7gJitYs4TBvoA_6a243e09d4a9afc516b747f6_1782124155912_completion_certificate.pdf" target="_blank" rel="noopener noreferrer">
+                View certificate PDF ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-mark">F</div>
+          <div class="cert-info">
+            <span>FORAGE · COMPLETION CERTIFICATE</span>
+            <h3>Job Simulation Certificate 2</h3>
+            <p>Open the original PDF certificate issued by Forage.</p>
+            <div class="certificate-buttons">
+              <a href="https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_6a243e09d4a9afc516b747f6_1780894789971_completion_certificate.pdf" target="_blank" rel="noopener noreferrer">
+                View certificate PDF ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="section-heading reveal">
+        <span class="section-kicker">05 / EDUCATION</span>
+        <h2>Where I’m <span class="gradient-text">learning.</span></h2>
+      </div>
+
+      <article class="education-card reveal">
+        <span class="education-pin"></span>
+        <div>
+          <span class="date-label">2025 — 2029 (EXPECTED)</span>
+          <h3>Vellore Institute of Technology</h3>
+          <p>Chennai, Tamil Nadu</p>
+          <strong>B.Tech · Computer Science and Engineering (Core)</strong>
+          <span class="current-label">CURRENTLY IN SECOND YEAR</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="section" id="experience">
+      <div class="section-heading reveal">
+        <span class="section-kicker">06 / LEADERSHIP & EXPERIENCE</span>
+        <h2>Working with people, <span class="gradient-text">not just code.</span></h2>
+      </div>
+
+      <div class="experience-list">
+        <article class="experience-item reveal">
+          <span class="experience-date">AUG 2026 — PRESENT</span>
+          <div>
+            <h3>Management Lead</h3>
+            <p class="experience-org">Nexus Club · VIT Chennai</p>
+            <p>Lead management and execution of events organised by Nexus, a technical club, including hackathons and the Nexus Forum.</p>
+          </div>
+        </article>
+
+        <article class="experience-item reveal">
+          <span class="experience-date">OCT 2026</span>
+          <div>
+            <h3>Student Coordinator</h3>
+            <p class="experience-org">Innovation Design Challenge · VIT Chennai</p>
+            <p>Coordinated a VIT-level project expo, managing approximately 250 participants and attendees, registrations and on-ground support.</p>
+          </div>
+        </article>
+
+        <article class="experience-item reveal">
+          <span class="experience-date">OTHER WORK</span>
+          <div>
+            <h3>Organising Committee Member</h3>
+            <p class="experience-org">Hackathons & Campus Events</p>
+            <p>Contributed to organising hackathons and campus events by club.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <span class="section-kicker">07 / CONTACT</span>
+        <h2>Have an opportunity<br>or an interesting problem?</h2>
+        <p>I’d be glad to hear about it. I’m open to internship opportunities, project collaborations and conversations with people building useful things.</p>
+
+        <a class="button button-primary" href="mailto:yashasviadlak8@gmail.com">Email me <span>↗</span></a>
+
+        <div class="contact-socials">
+          <a href="https://github.com/yashasviadlak8-maker" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/github/F4F2FA" alt="GitHub"> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/yashasvi-adlak-1b65a73a1/" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/linkedin/79B8FF" alt="LinkedIn"> LinkedIn
+          </a>
+          <a href="https://www.instagram.com/yashasviadlak/" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/instagram/FF91C8" alt="Instagram"> Instagram
+          </a>
+          <a href="mailto:yashasviadlak8@gmail.com">
+            <img src="https://cdn.simpleicons.org/gmail/FF91C8" alt="Email"> Email
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span>&lt;</span>YA<span>/&gt;</span></a>
+    <p>Designed and built by Yashasvi Adlak.</p>
+    <span>© <span id="current-year"></span></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
